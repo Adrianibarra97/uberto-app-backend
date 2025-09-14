@@ -38,8 +38,8 @@ dependencies {
     providedRuntime("org.springframework.boot:spring-boot-starter-tomcat")
 
     // conexión a la base de datos
-    runtimeOnly("org.postgresql:postgresql")
-    implementation("org.springframework.boot:spring-boot-starter-data-jpa")
+    // runtimeOnly("org.postgresql:postgresql")
+    // implementation("org.springframework.boot:spring-boot-starter-data-jpa")
 
     // conexion con Gmal
     implementation("org.springframework.boot:spring-boot-starter-mail")
