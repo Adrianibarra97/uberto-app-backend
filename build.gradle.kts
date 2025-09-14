@@ -7,7 +7,7 @@ plugins {
     war
 }
 
-group = "ar.edu.unsam.proyecto"
+group = "org.aser"
 version = "0.0.1-SNAPSHOT"
 
 allOpen {
